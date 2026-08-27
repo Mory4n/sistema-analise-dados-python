@@ -1,0 +1,59 @@
+O cliente deseja cadastrar números e depois consultar informações sobre eles.
+Como por exemplo:
+- Adicionar
+- Visualizar o que cadastrou
+- Análise dos números
+    - Quantos valores
+    - Soma
+    - Média
+    - Maior e Menor
+    - Quantos pares e ímpares
+- Organizar os números Crescente e Decrescente
+- Procurar valor específico. Se está cadastrado e quantas vezes.
+- Remover valor específico. Caso tenha mais de um número igual, remover apenas 1
+- Sair
+
+Atenção!
+- Voltar ao menu depois de cada função
+- Tratar erros
+- Se a função precisar de números na lista, verificar se ela está vazia.
+
+Algoritmo:
+0º Abrir um Menu para onde o cliente deseja ir
+    - Se apertar em Cadastrar:
+        1º Receber número
+        2º Guardar em uma lista esse número
+        3º Avisar que foi cadastrado
+4º Voltar para o menu
+    - Se apertar em Visualizar
+        Mostrar lista cadastrada
+5º Voltar para o menu
+    - Se apertar analisar
+        Mostrar a análise:
+            6º Contar quantos valores
+            7º Fazer uma soma de todos os valores
+            8º Tirar uma média dos valores (Soma todos, e divide pela quantidade)
+            9º Analisar e pegar o maior e o menor e apresentar.
+            10º Analisar e ver os pares e ímpares. Contar e mostrar quais são.
+11º Voltar para o menu
+    - Se apertar Organizar:
+        12ºº Mostrar as opções Crescente e Decrescente.
+            13º Crescente, vai do menor para o maior.
+            14º Decrescente, vai do maior para o menor.
+15º Voltar para o menu
+    - Se apertar Procurar:
+        16º perguntar qual número ele deseja procurar.
+            - Se o número estiver na lista:
+                17º Conte quantos tem, e mostre que está cadastrado.
+            - Se o número não estiver na lista:
+                17º Avise-o que o número que deseja não está cadastrado.
+18º Voltar para o menu
+    - Se apertar Remover:
+        19º perguntar qual número ele deseja procurar.
+            - Se o número estiver cadastrado:
+                20º Remover e avisar para ele que foi removido. (Talvez mostrar lista nova)
+            - Se o número não estiver cadastrado:
+                21º Avise-o que o número que deseja não está cadastrado.
+22º Voltar para o menu
+    - Se apertar Sair:
+        23º Dê adeus e finalize o programa.
