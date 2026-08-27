@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Launch em outra janela
+.vscode/
+
+# Laboratório de testes
+.rascunho.py/
