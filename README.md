@@ -13,6 +13,18 @@ Projeto em Python para cadastro e análise de dados numéricos
 ## Tecnologias utilizadas
 - Python
 
+## Capturas de execução
+
+### Menu principal
+Interface de navegação pelo terminal, apresentando as operações disponíveis no sistema.
+
+![Menu principal do sistema](python-menu.png)
+
+### Análise dos dados
+Demonstração dos cálculos matemáticos e da classificação dos valores numéricos cadastrados.
+
+![Resultado da análise de dados](python-analise.png)
+
 ## Como executar
 1. Clone este repositório
 2. Abra a pasta do projeto
